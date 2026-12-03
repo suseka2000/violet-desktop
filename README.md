@@ -4,9 +4,12 @@
 
 ## Скачать
 
-Установщики для **Windows x64** и **Mac Apple Silicon (M1 и новее)** доступны в [последнем выпуске](https://github.com/suseka2000/violet-desktop/releases/latest).
+- **Windows x64 — 0.6.15:** [скачать установщик](https://github.com/suseka2000/violet-desktop/releases/download/v0.6.15/Violet-0.6.15-win-x64.exe).
+- **Mac Apple Silicon (M1 и новее) — 0.6.14:** [скачать DMG](https://github.com/suseka2000/violet-desktop/releases/download/v0.6.14/Violet-0.6.14-mac-arm64.dmg).
 
-В установленном приложении используйте меню **Violet → Проверить обновления**. Обновление сохраняет проекты на компьютере. Адрес обновлений не изменился.
+[Что нового в Windows 0.6.15](https://github.com/suseka2000/violet-desktop/releases/tag/v0.6.15).
+
+Windows: в установленном приложении используйте меню **Violet → Проверить обновления**. Обновление сохраняет проекты на компьютере. Выпуск 0.6.15 предназначен только для Windows; актуальная версия macOS — 0.6.14.
 
 Mac Intel больше не поддерживается; прежние установщики доступны только в архиве выпусков.
 
