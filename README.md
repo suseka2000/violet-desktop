@@ -4,12 +4,12 @@
 
 ## Скачать
 
-- **Windows x64 — 0.6.28:** [скачать установщик](https://github.com/suseka2000/violet-desktop/releases/download/v0.6.28/Violet-0.6.28-win-x64.exe).
+- **Windows x64 — 0.6.36:** [скачать установщик](https://github.com/suseka2000/violet-desktop/releases/download/v0.6.36/Violet-0.6.36-win-x64.exe).
 - **Mac Apple Silicon (M1 и новее) — 0.6.14:** [скачать DMG](https://github.com/suseka2000/violet-desktop/releases/download/v0.6.14/Violet-0.6.14-mac-arm64.dmg).
 
-[Что нового в Windows 0.6.28](https://github.com/suseka2000/violet-desktop/releases/tag/v0.6.28).
+[Что нового в Windows 0.6.36](https://github.com/suseka2000/violet-desktop/releases/tag/v0.6.36).
 
-Windows: в установленном приложении используйте меню **Violet → Проверить обновления**. Обновление сохраняет проекты на компьютере. Выпуск 0.6.28 предназначен только для Windows; актуальная версия macOS — 0.6.14.
+Windows: в установленном приложении используйте меню **Violet → Проверить обновления**. Обновление сохраняет проекты на компьютере. Выпуск 0.6.36 предназначен только для Windows; актуальная версия macOS — 0.6.14.
 
 Mac Intel больше не поддерживается; прежние установщики доступны только в архиве выпусков.
 
