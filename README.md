@@ -4,14 +4,16 @@
 
 ## Скачать
 
-- **Windows x64 — 0.6.36:** [скачать установщик](https://github.com/suseka2000/violet-desktop/releases/download/v0.6.36/Violet-0.6.36-win-x64.exe).
-- **Mac Apple Silicon (M1 и новее) — 0.6.14:** [скачать DMG](https://github.com/suseka2000/violet-desktop/releases/download/v0.6.14/Violet-0.6.14-mac-arm64.dmg).
+- **Windows x64 — 0.6.42:** [скачать установщик](https://github.com/suseka2000/violet-desktop/releases/download/v0.6.42/Violet-0.6.42-win-x64.exe).
+- **Mac Apple Silicon (M1 и новее) — 0.6.42:** [скачать DMG](https://github.com/suseka2000/violet-desktop/releases/download/v0.6.42/Violet-0.6.42-mac-arm64.dmg).
 
-[Что нового в Windows 0.6.36](https://github.com/suseka2000/violet-desktop/releases/tag/v0.6.36).
+[Что нового в 0.6.42](https://github.com/suseka2000/violet-desktop/releases/tag/v0.6.42) · [Последний выпуск](https://github.com/suseka2000/violet-desktop/releases/latest)
 
-Windows: в установленном приложении используйте меню **Violet → Проверить обновления**. Обновление сохраняет проекты на компьютере. Выпуск 0.6.36 предназначен только для Windows; актуальная версия macOS — 0.6.14.
+В установленной программе используйте меню **Violet → Проверить обновления**. Обновление сохраняет проекты на компьютере.
 
-Mac Intel больше не поддерживается; прежние установщики доступны только в архиве выпусков.
+На первой установке macOS может потребовать подтверждение запуска. Бесплатная подпись Violet не заменяет Apple Developer ID и нотариализацию.
+
+Mac Intel больше не поддерживается; прежние установщики доступны в архиве выпусков.
 
 ## О репозитории
 
