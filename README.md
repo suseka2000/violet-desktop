@@ -4,10 +4,10 @@
 
 ## Скачать
 
-- **Windows x64 — 0.6.49:** [скачать установщик](https://github.com/suseka2000/violet-desktop/releases/download/v0.6.49/Violet-0.6.49-win-x64.exe).
-- **Mac Apple Silicon (M1 и новее) — 0.6.49:** [скачать DMG](https://github.com/suseka2000/violet-desktop/releases/download/v0.6.49/Violet-0.6.49-mac-arm64.dmg).
+- **Windows x64 — 0.6.50:** [скачать установщик](https://github.com/suseka2000/violet-desktop/releases/download/v0.6.50/Violet-0.6.50-win-x64.exe).
+- **Mac Apple Silicon (M1 и новее) — 0.6.50:** [скачать DMG](https://github.com/suseka2000/violet-desktop/releases/download/v0.6.50/Violet-0.6.50-mac-arm64.dmg).
 
-[Что нового в 0.6.49](https://github.com/suseka2000/violet-desktop/releases/tag/v0.6.49) · [Последний выпуск](https://github.com/suseka2000/violet-desktop/releases/latest)
+[Что нового в 0.6.50](https://github.com/suseka2000/violet-desktop/releases/tag/v0.6.50) · [Последний выпуск](https://github.com/suseka2000/violet-desktop/releases/latest)
 
 В установленной программе используйте меню **Violet → Проверить обновления**. Обновление сохраняет проекты на компьютере.
 
